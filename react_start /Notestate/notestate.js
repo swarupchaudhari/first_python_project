@@ -1,3 +1,4 @@
+
 import NoteContext from "./noteContext";
 import { useState } from "react";
 
@@ -25,3 +26,6 @@ return (
         {props.children}
     </NoteContext.Provider>
 )
+
+
+export default NoteState;
